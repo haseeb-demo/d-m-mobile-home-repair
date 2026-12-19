@@ -1,0 +1,103 @@
+{
+  "longitude": -119.7021463,
+  "input_id": "f470c93c-ced0-4d3f-a33d-925709487f2e",
+  "link": "https://www.google.com/maps/place/D+%26+M+Mobile+Home+Repair/data=!4m7!3m6!1s0x80945c7387085f9f:0xf2d023b2319c7054!8m2!3d36.8022873!4d-119.7021463!16s%2Fg%2F1tsljzfn!19sChIJn18Ih3NclIARVHCcMbIj0PI?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "17496523800577863764",
+  "title": "D & M Mobile Home Repair",
+  "categories": [
+    "Roofing contractor"
+  ],
+  "category": "Roofing contractor",
+  "address": "2664 Dewitt Ave, Clovis, CA 93612",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 291-0010",
+  "plus_code": "R72X+W4 Clovis, California",
+  "review_count": 2,
+  "review_rating": 3,
+  "reviews_per_rating": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "latitude": 36.802287299999996,
+  "longtitude": -119.7021463,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=qTaNs-4hxNlNiyXASJZsLg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=265.7631&pitch=0&thumbfov=100",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945c7387085f9f:0xf2d023b2319c7054",
+  "street_view_url": "",
+  "place_id": "ChIJn18Ih3NclIARVHCcMbIj0PI",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "D & M Mobile Home Repair (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "2664 Dewitt Ave",
+    "city": "Clovis",
+    "postal_code": "93612",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Susan Brand",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLFZ8rJjuzB4Ftxp8GSbftP_GZ_Hp_hJieazeQuWX_kEjN-mQ=s120-c-rp-mo-br100",
+      "Rating": 1,
+      "Description": "I have know idea why they would ask for a review from us, called and left three messages,  no one ever called back.",
+      "Images": null,
+      "When": "6 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURpM0tEQ2t3RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/104079131911266667690/reviews?hl=en-US",
+      "posted_at_unix_micros": 1606571382399355,
+      "updated_at_unix_micros": 1606571604781649,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I have know idea why they would ask for a review from us, called and left three messages,  no one ever called back.",
+      "text_translated": "",
+      "published_at": "2020-11-28T13:49:42.399355Z"
+    },
+    {
+      "Name": "Steven Perrett",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWxthRuqUuaudyUmnYdLT_ZJ9PZWK55mBcP8L_bXsk_wOuqhCQ=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "5 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNhN3VUWEN3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101237143317229358346/reviews?hl=en-US",
+      "posted_at_unix_micros": 1627810924278641,
+      "updated_at_unix_micros": 1627810924278641,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2021-08-01T09:42:04.278641Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
